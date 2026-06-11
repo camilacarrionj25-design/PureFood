@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PureFood Cart</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <a href="index.html" class="logo">
+    PureFood
+</a>
+    <input
+type="text"
+placeholder="Search healthy foods products..."
+id="searchBar"
+onkeyup="searchProducts()">
+
+   <a href="cart.html" class="cart-link">
+    Cart (<span id="cart-count">0</span>)
+</a>
+</header>
+<section class="cart-container">
+
+    <h1 class="cart-title">Your Cart</h1>
+
+    <div class="cart-item">
+
+        <img src="Images/bread.jpg" alt="Sourdough Bread">
+
+        <div class="item-info">
+
+            <h2>Sourdough Bread</h2>
+
+            <p>
+                Traditional fermented bread with a rich flavor,
+                natural ingredients, and gut-friendly benefits.
+            </p>
+
+            <div class="item-controls">
+
+                <div class="mini-qty">
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+                </div>
+
+           <button class="remove-btn" onclick="removeItem(this)">
+    Remove
+</button>
+
+            </div>
+
+        </div>
+
+        <div class="price">US$4.50</div>
+
+    </div>
+
+    <div class="cart-item">
+
+        <img src="Images/almondbutter.jpg" alt="Almond Butter">
+
+        <div class="item-info">
+
+            <h2>Almond Butter</h2>
+
+            <p>
+                Smooth and creamy spread made from roasted almonds,
+                rich in healthy fats and protein.
+            </p>
+
+            <div class="item-controls">
+
+                <div class="mini-qty">
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+                </div>
+
+               <button class="remove-btn" onclick="removeItem(this)">
+    Remove
+</button>
+
+            </div>
+
+        </div>
+
+        <div class="price">US$8.50</div>
+
+    </div>
+
+   <div class="cart-summary">
+
+    <div class="summary-left">
+
+        <p>Subtotal: <span id="subtotal">US$13.00</span></p>
+        <p>Delivery: US$3.00</p>
+        <h2>Total: <span id="total">US$16.00</span></h2>
+
+    </div>
+
+    <a href="checkout.html" class="checkout-btn">
+        Proceed to Checkout
+    </a>
+
+</div>
+
+</div>
+
+</section>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pure Food</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Pure Food</div>
+
+    <input
+type="text"
+placeholder="Search healthy foods products..."
+id="searchBar"
+onkeyup="searchProducts()">
+
+    <a href="cart.html" class="cart-link">
+    Cart (<span id="cart-count">0</span>)
+</a>
+</header>
+
+<section class="hero">
+    <h1>Wholesome Food for a Healthier You</h1>
+    <p>Organic, natural and nutritious products for your daily life</p>
+
+    <a href="catalog.html" class="shop-btn">
+        Shop Healthy
+    </a>
+</section>
+
+<section class="categories">
+
+<section class="categories">
+
+    <h2>SHOP BY CATEGORY</h2>
+
+    <div class="category-grid">
+
+        <div class="category-card" onclick="toggleHealthy()">
+            Healthy Snacks
+            <br><br>
+            🥗
+        </div>
+
+        <div class="category-card" onclick="toggleBeverages()">
+    Beverages
+    <br><br>
+    🥤
+</div>
+
+     <div class="category-card" onclick="toggleProtein()">
+    High-Protein
+    <br><br>
+    💪
+</div>
+
+       <div class="category-card" onclick="toggleBakery()">
+    Bakery
+    <br><br>
+    🥐
+</div>
+
+    </div>
+
+</section>
+<section id="healthy-snacks" style="display:none;">
+
+    <h2>Healthy Snacks</h2>
+
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="Images/granola.jpg">
+            <h3>Organic Granola</h3>
+            <p>$7.00</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="Images/chia.jpg">
+            <h3>Chia Seeds</h3>
+            <p>$6.00</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="Images/yogurt.jpg">
+            <h3>Greek Yogurt</h3>
+            <p>$5.00</p>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+
+</section>
+<section id="beverage-products" style="display:none;">
+
+    <h2>Beverages</h2>
+
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="Images/gatorade.jpg" alt="Gatorade">
+            <h3>Gatorade</h3>
+            <p>$1.40</p>
+            <button class="add-btn" onclick="addToCart()">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="Images/redbull.jpg" alt="Red Bull">
+            <h3>Red Bull</h3>
+            <p>$1.50</p>
+            <button class="add-btn" onclick="addToCart()">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="Images/water.jpg" alt="Water">
+            <h3>Water</h3>
+            <p>$1.00</p>
+            <button class="add-btn" onclick="addToCart()">
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+</section>
+<section id="protein-products" style="display:none;">
+
+    <h2>High-Protein</h2>
+
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="Images/questbar.jpg" alt="Quest Protein Bar">
+            <h3>Quest Protein Bar</h3>
+            <p>$5.00</p>
+            <button class="add-btn" onclick="addToCart()">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="Images/questshake.jpg" alt="Quest Protein Shake">
+            <h3>Quest Protein Shake</h3>
+            <p>$4.50</p>
+            <button class="add-btn" onclick="addToCart()">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product-card">
+            <img src="Images/proteinpowder.jpg" alt="Protein Powder">
+            <h3>Protein Powder</h3>
+            <p>$55.00</p>
+            <button class="add-btn" onclick="addToCart()">
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+</section>
+<section id="bakery-products" style="display:none;">
+
+    <h2>Bakery</h2>
+
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="Images/bread.jpg" alt="Sourdough Bread">
+
+            <h3>Sourdough Bread</h3>
+
+            <p>$4.50</p>
+
+            <button class="add-btn" onclick="addToCart()">
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+</section>
+<section class="products">
+
+<h2>POPULAR PRODUCTS</h2>
+
+<div class="product-grid">
+
+<div class="product-card">
+<img src="Images/matcha.jpg">
+<h3>Matcha Powder</h3>
+<p>$9.00</p>
+<button class="add-btn" onclick="addToCart()">
+    Add to Cart
+</button>
+</div>
+
+<div class="product-card">
+<img src="Images/peanutbutter.jpg">
+<h3>Peanut Butter</h3>
+<p>$6.00</p>
+<button class="add-btn" onclick="addToCart()">
+    Add to Cart
+</button>
+</div>
+
+<div class="product-card">
+<img src="Images/brownies.jpg">
+<h3>Healthy Brownies</h3>
+<p>$3.50</p>
+<button class="add-btn" onclick="addToCart()">
+    Add to Cart
+</button>
+</div>
+
+<div class="product-card">
+<img src="Images/bread.jpg">
+<h3>Sourdough Bread</h3>
+<p>$4.50</p>
+<button class="add-btn" onclick="addToCart()">
+    Add to Cart
+</button>
+</div>
+
+</div>
+
+</section>
+<script src="script.js"></script>
+</body>
+</html>

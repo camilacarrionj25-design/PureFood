@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PureFood Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+    PureFood
+</a>
+
+    <input
+type="text"
+placeholder="Search healthy foods products..."
+id="searchBar"
+onkeyup="searchProducts()">
+
+    <a href="cart.html" class="cart-link">
+    Cart (<span id="cart-count">0</span>)
+</a>
+</header>
+
+<section class="checkout-container">
+
+    <h1 class="checkout-title">Checkout</h1>
+
+    <hr>
+
+    <h2 class="section-title">Shipping Details</h2>
+
+    <div class="shipping-grid">
+
+        <input type="text" placeholder="Full Name">
+        <input type="text" placeholder="Address">
+
+        <input type="email" placeholder="Email">
+        <input type="text" placeholder="City">
+
+    </div>
+
+    <div class="phone-row">
+        <input type="text" placeholder="Phone Number">
+    </div>
+
+    <hr>
+
+    <div class="checkout-bottom">
+
+        <div class="payment-section">
+
+            <h2>Payment</h2>
+
+            <input type="text" placeholder="Card Number">
+
+            <input type="text" placeholder="Expiring Date">
+
+            <input type="text" placeholder="CVV">
+
+        </div>
+
+        <div class="order-summary">
+
+            <h2>Order Summary</h2>
+
+            <p>Subtotal (2 products): $13.00</p>
+            <p>Delivery: $3.00</p>
+            <p>Total: $16.00</p>
+
+          <button onclick="placeOrder()" class="place-order-btn">
+    Place Order
+</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>

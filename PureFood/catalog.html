@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PureFood Catalog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+    PureFood
+</a>
+
+    <input
+type="text"
+placeholder="Search healthy foods products..."
+id="searchBar"
+onkeyup="searchProducts()">
+
+    <a href="cart.html" class="cart-link">
+    Cart (<span id="cart-count">0</span>)
+</a>
+</header>
+
+<section class="catalog-container">
+
+    <div class="main-product">
+
+        <div class="product-image">
+            <img src="Images/granola.jpg" alt="Organic Granola">
+        </div>
+
+        <div class="product-info">
+
+            <p class="rating">⭐⭐⭐⭐⭐ (4.5)</p>
+
+            <h2>Organic Granola</h2>
+
+            <h3>$7.00</h3>
+
+            <p class="description">
+                Healthy mix of oats, nuts, and natural sweeteners.
+            </p>
+
+            <div class="quantity-selector">
+                <button onclick="changeQty(-1)">−</button>
+                <span id="qty">1</span>
+                <button onclick="changeQty(1)">+</button>
+            </div>
+
+          <button class="add-btn" onclick="addToCart()">
+    Add to Cart
+</button>
+</div>
+
+
+    </div>
+
+ <div class="recommendation-section">
+
+    <div class="promo-box">
+        <h2>Perfect Pairings for Your Granola!</h2>
+    </div>
+
+    <div class="related-products">
+
+        <!-- CHIA -->
+        <div class="related-card">
+
+            <img src="Images/chia.jpg" alt="Chia Seeds">
+
+            <div class="related-info">
+
+                <div class="top-row">
+                    <h3>Chia Seeds</h3>
+                    <span>$6.00</span>
+                </div>
+
+                <p>
+                    Rich in fiber, omega-3, and antioxidants.
+                </p>
+
+                <div class="bottom-row">
+
+                    <button class="add-btn" onclick="addToCart()">
+                        Add to Cart
+                    </button>
+
+                    <div class="mini-qty">
+                        <button>-</button>
+                        <span>1</span>
+                        <button>+</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- YOGURT -->
+        <div class="related-card">
+
+            <img src="Images/yogurt.jpg" alt="Greek Yogurt">
+
+            <div class="related-info">
+
+                <div class="top-row">
+                    <h3>Greek Yogurt</h3>
+                    <span>$5.00</span>
+                </div>
+
+                <p>
+                    High in protein and probiotics.
+                </p>
+
+                <div class="bottom-row">
+
+                    <button class="add-btn" onclick="addToCart()">
+                        Add to Cart
+                    </button>
+
+                    <div class="mini-qty">
+                        <button>-</button>
+                        <span>1</span>
+                        <button>+</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
